@@ -1,0 +1,20 @@
+{
+  "name": "multi-branch-inventory-rbac",
+  "version": "1.0.0",
+  "description": "Secure Web-Based Multi-Branch Inventory and Reporting System with RBAC",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "db:init": "cd server && node scripts/init-db.js",
+    "db:seed": "cd server && node scripts/seed.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "tailwindcss": "^4.1.18"
+  }
+}
